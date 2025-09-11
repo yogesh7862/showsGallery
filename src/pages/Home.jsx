@@ -12,7 +12,9 @@ function Home({ search, data }) {
       show.genre.join(" ").toLowerCase().includes(s)
     );
   });
-  git remote add origin git@github.com:yogesh7862/showsGallery.git
+
+  
+
   return (
     <main className="grid">
       {filteredData.map((show) => (
