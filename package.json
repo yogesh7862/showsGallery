@@ -1,8 +1,9 @@
 {
-  "name": "movie",
+  "name": "shows-gallery",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "description": "React app for browsing and searching a local TV shows collection.",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
